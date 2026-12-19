@@ -20,6 +20,6 @@ int main(){
     cout<<d--<<endl;
     cout<<d<<endl;
 
-    int f=5;
-    cout<<(++f)*(++f)<<endl;
+    // int f=5;
+    // cout<<(++f)*(++f)<<endl;
 }
