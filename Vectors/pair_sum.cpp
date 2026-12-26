@@ -2,7 +2,8 @@
 using namespace std;
 
 int main(){
-    vector<int>arr{10,20,30,40,60,70};
+    vector<int>arr{10,20,40,60,70};
+    int sum=80;
 
     // print all pairs
     // outer loop will traverse for each element
@@ -11,7 +12,10 @@ int main(){
 
         // for every element, will traverse on aage waale elements
         for (int j=i+1; j<arr.size(); j++){
-            cout<<"("<<element<<", "<<arr[j]<<")"<<endl;
+            // cout<<"("<<element<<", "<<arr[j]<<")"<<endl;
+            if(element+arr[j]==sum){
+                cout<<"Pair found: "<<element<<", "<<arr[j]<<endl;
+            }
         }
     }
     return 0;
