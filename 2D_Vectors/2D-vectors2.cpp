@@ -2,8 +2,8 @@
 using namespace std;
 
 int main(){
-    int row=3;
-    int col=5;
+    int row=4;
+    int col=6;
 
     vector<vector<int>>arr(row, vector<int>(col, -1));
 
