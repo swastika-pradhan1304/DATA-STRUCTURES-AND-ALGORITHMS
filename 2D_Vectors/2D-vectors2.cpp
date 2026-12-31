@@ -5,7 +5,7 @@ int main(){
     int row=4;
     int col=6;
 
-    // declaration of rows and columns
+    // declaration of rows and columns.
     vector<vector<int>>arr(row, vector<int>(col, -1));
 
     for (int i=0; i<arr.size(); i++){
